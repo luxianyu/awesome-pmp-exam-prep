@@ -56,6 +56,7 @@ The Project Management Professional (PMP)® credential is awarded by the Project
 
 ## Other study providers
 
+- [CertRidge](https://certridge.com/certifications/pmi-pmp/practice-questions) - 15 free PMP practice questions with an explanation for every option, plus a free [cheat sheet](https://certridge.com/certifications/pmi-pmp/cheat-sheet); the full question bank is paid.
 - [Project Management Academy](https://www.projectmanagementacademy.net/) - a long-running provider of paid PMP courses; check its site for free material.
 
 ## Contributing
