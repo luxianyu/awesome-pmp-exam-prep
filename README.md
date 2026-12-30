@@ -56,6 +56,7 @@ The Project Management Professional (PMP)® credential is awarded by the Project
 
 ## Other study providers
 
+- [PassIT](https://passitstudy.com/en/demo/pmi_pmp/) - Free PMP practice exam with explained questions and domain feedback; the full question bank is a one-time €2.99 purchase.
 - [Project Management Academy](https://www.projectmanagementacademy.net/) - a long-running provider of paid PMP courses; check its site for free material.
 
 ## Contributing
